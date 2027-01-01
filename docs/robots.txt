@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmeddpordpore3-sudo.github.io/hornet-updates/sitemap.xml
